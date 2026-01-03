@@ -1,0 +1,13 @@
+### 1. Seed Data
+GET http://localhost:8080/seed
+
+### 2. N+1 Problem Demo
+# Check VS Code Terminal logs after running this
+GET http://localhost:8080/n-plus-one
+
+### 3. Optimized Solution (Eager Loading)
+# Check VS Code Terminal logs after running this
+GET http://localhost:8080/optimized
+
+### 4. Raw JSON Demo (Struct Tags)
+GET http://localhost:8080/raw-json
